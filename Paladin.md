@@ -13,5 +13,6 @@ Noble warrior symbol of all that is right and true in the world.
 ## Ranger
 
 ### Basic abilities
+* Fighting with two weapons have no penalty for ranger.
 * Can hunt animal if have friendly reaction. Hunting kill animal and get food.
 * Can calm down animal if reaction is careful and animal fail their save throws.
