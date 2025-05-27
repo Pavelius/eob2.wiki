@@ -2,10 +2,10 @@ A new skill screen have all abilities of characters. For common representation a
 
 ![Skill screen](https://raw.githubusercontent.com/Pavelius/eob2/refs/heads/master/screenshoots/scr00011.bmp)
 
-Sample screen of spell memorization. In the bottom we see console message. Look like character named `Quelenna` shown her items before open spell memorization list.
+Sample screen of spell memorization. In the bottom we see console message. Looks like character named `Quelenna` shown her items before open spell memorization list.
 
 ![Skill screen](https://raw.githubusercontent.com/Pavelius/eob2/refs/heads/master/screenshoots/scr00010.bmp)
 
-Basic anility information screen. We see statistic of ranger `Helm`.
+Basic ability information screen. Look at statistic of ranger `Helm`.
 
 ![Skill screen](https://raw.githubusercontent.com/Pavelius/eob2/refs/heads/master/screenshoots/scr00012.bmp)
